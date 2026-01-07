@@ -1,0 +1,7 @@
+Debug/*
+.DS_Store
+.cproject
+.mxproject
+.osx.project
+.project
+.settings/
